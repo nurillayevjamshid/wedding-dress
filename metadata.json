@@ -1,0 +1,7 @@
+{
+  "name": "Menga Wedding Salon",
+  "description": "A beautiful website for a wedding salon featuring virtual try-on for dresses and suits, customer testimonials, and a showcase of our expert team. Available in multiple languages.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
